@@ -1,0 +1,11 @@
+Kaggle, Tesla T4 (1 of 2 used), llama.cpp 6606b17, -DGGML_CUDA_NO_VMM=ON, CUDA arch 75
+
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 14911 MiB):
+  Device 0: Tesla T4, compute capability 7.5, VMM: no, VRAM: 14911 MiB
+| model                          |       size |     params | backend    | ngl |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | --: | --------------: | -------------------: |
+| qwen35 4B Q4_K - Medium        |   2.54 GiB |     4.21 B | CUDA       |  99 |   1 |           pp512 |      1973.52 ± 15.91 |
+| qwen35 4B Q4_K - Medium        |   2.54 GiB |     4.21 B | CUDA       |  99 |   1 |          pp2048 |       1967.80 ± 1.74 |
+| qwen35 4B Q4_K - Medium        |   2.54 GiB |     4.21 B | CUDA       |  99 |   1 |           tg128 |         64.98 ± 0.31 |
+
+build: 6606b17 (1)
