@@ -1,0 +1,12 @@
+# All Python packages for this repo (installed into .venv by scripts/01_install_deps.sh)
+# REST API (api/app.py)
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2
+# logging proxy (proxy/log_proxy.py)
+aiohttp
+# load test (bench/loadtest.py)
+httpx
+numpy
+pandas
+matplotlib
