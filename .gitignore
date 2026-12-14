@@ -1,0 +1,40 @@
+# model weights are large: they live in /opt/models on the server, never in git
+*.gguf
+
+# secrets and machine-specific settings
+config.local.env
+.env
+*.env.local
+
+# request logs contain user queries: keep them on the server only
+logs/
+nohup.out
+
+# local testing only (fake model server for trying the API without a GPU)
+dev/
+
+# notes about another team's backend (not part of this service)
+llm_request_params.md
+
+# python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# editors and OS files
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# internal integration notes written for another team's backend (not part of this project)
+INTEGRATION_GUIDE.md

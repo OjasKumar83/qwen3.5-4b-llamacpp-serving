@@ -1,0 +1,7 @@
+# Keep Linux line endings so the scripts run on the Ubuntu server even when committed from Windows.
+*.sh     text eol=lf
+*.py     text eol=lf
+*.env    text eol=lf
+*.md     text eol=lf
+*.txt    text eol=lf
+*.csv    text eol=lf
